@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "name": "NoiseFit Halo watch",
+      "shortdescription": "AMOLED display, fitness tracking, and call support",
+      "description": "A stylish smartwatch with a 1.43” AMOLED display, 100+ sports modes, heart rate and SpO2 monitoring, and Bluetooth calling support.",
+      "price": "3,999",
+      "rating": 4.3,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "boAt Rockerz 255 Pro+ Earphones",
+      "shortdescription": "Wireless neckband with fast charging",
+      "description": "Bluetooth neckband earphones with up to 40 hours of playtime, ASAP fast charging, and IPX7 water resistance.",
+      "price": "1,199",
+      "rating": 4.5
+    },
+    {
+      "id": "3",
+      "name": "Samsung Galaxy M14 5G",
+      "shortdescription": "Budget 5G smartphone with a 6000mAh battery",
+      "description": "Samsung M14 offers a 6.6” FHD+ display, Exynos 1330 processor, 50MP triple camera, and a large 6000mAh battery.",
+      "price": "11,999",
+      "rating": 4.2
+    },
+    {
+      "id": "4",
+      "name": "OnePlus Nord Buds 2",
+      "shortdescription": "TWS with ANC and deep bass",
+      "description": "OnePlus Nord Buds 2 offer active noise cancellation, 12.4mm dynamic drivers, and Dolby Atmos support for immersive audio.",
+      "price": "2,999",
+      "rating": 4.4
+    },
+    {
+      "id": "5",
+      "name": "HP Laptop 15s (Ryzen 5)",
+      "shortdescription": "Mid-range laptop with Ryzen 5 and 512GB SSD",
+      "description": "HP 15s with Ryzen 5 5500U, 8GB RAM, 512GB SSD, and Windows 11 – ideal for students and professionals.",
+      "price": "42,990",
+      "rating": 4.1
+    },
+    {
+      "id": "6",
+      "name": "Realme Narzo 60x 5G",
+      "shortdescription": "Sleek design with 120Hz display",
+      "description": "A stylish 5G phone with Dimensity 6100+ processor, 120Hz refresh rate, and 64MP AI camera.",
+      "price": "11,499",
+      "rating": 4
+    },
+    {
+      "id": "7",
+      "name": "Amazon Echo Dot (5th Gen)",
+      "shortdescription": "Smart speaker with Alexa voice assistant",
+      "description": "Enjoy voice-controlled music, smart home control, and weather updates with the improved Echo Dot speaker.",
+      "price": "4,499",
+      "rating": 4.5
+    },
+    {
+      "id": "8",
+      "name": "Redgear Cloak Wired Gaming Headphones",
+      "shortdescription": "Gaming headset with RGB and mic.",
+      "description": "Over-ear wired headphones with 50mm drivers, RGB lighting, and noise-isolating mic for immersive gaming.",
+      "price": "1,999",
+      "rating": 4.2
+    },
+    {
+      "id": "9",
+      "name": "SanDisk 128GB Ultra microSD Card",
+      "shortdescription": "High-speed memory card for smartphones",
+      "description": "128GB Class 10 microSD card with A1 performance - ideal for storing photos, apps, and HD videos.",
+      "price": "899",
+      "rating": 4.7
+    },
+    {
+      "id": "10",
+      "name": "Syska LED 9W Smart Bulb",
+      "shortdescription": "Wi-Fi-enabled RGB LED smart bulb",
+      "description": "Control light colors, brightness, and schedule via app or voice commands using Alexa or Google Assistant.",
+      "price": "599",
+      "rating": 4.2
+    }
+  ]
+}
